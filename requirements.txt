@@ -1,0 +1,48 @@
+# Core Dependencies
+requests>=2.31.0
+click>=8.1.7
+colorama>=0.4.6
+tabulate>=0.9.0
+pygments>=2.17.2
+
+# Web Analysis
+beautifulsoup4>=4.12.2
+lxml>=4.9.3
+selenium>=4.15.2
+urllib3>=2.1.0
+
+# Cryptography
+cryptography>=41.0.7
+pycryptodome>=3.19.0
+
+# Forensics & Analysis
+pillow>=10.1.0
+pyexifdata>=0.0.2
+python-magic>=0.4.27
+
+# Steganography
+stegano>=0.11.4
+
+# Binary Analysis
+pyelftools>=0.29
+pefile>=2023.12.20
+capstone>=5.0.1
+
+# OSINT
+dnspython>=2.4.2
+whois>=0.9.7
+requests-html>=0.10.0
+
+# Utilities
+pyjwt>=2.8.1
+qrcode>=7.4.2
+python-barcode>=0.15.1
+
+# Development
+pytest>=7.4.3
+black>=23.12.0
+flake8>=6.1.0
+
+# Async & Threading
+aiohttp>=3.9.1
+aiofiles>=23.2.1
